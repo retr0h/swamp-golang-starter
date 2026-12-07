@@ -598,7 +598,6 @@ export function planFor(g: GlobalArgs): PlanEntry[] {
       "go",
       "commit-lint",
       "dep-review",
-      "greetings",
       "just-lint",
       "markdown-lint",
       "report-card",
